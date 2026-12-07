@@ -15,7 +15,7 @@
 | **Architecture / Design**    | REST API Design, Clean Architecture, Domain-Driven Design               |
 
 
-**Telegram:** [t.me/kaiser_wald](https://t.me/vibecoder67)
+[**Telegram:**](https://t.me/vibecoder67)
 
 ## `Achievements`
 
